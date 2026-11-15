@@ -37,13 +37,3 @@ relax 111
 emin_dos=  -0.50000,emax_dos=   0.50000,sig_dos=   0.01500
 nkpt=  265,nx=16,ny=16,nz=16
 ##input file for DFT calculations -- fcc-Pt, relevant parameters can be changed for steps involved in calculations.
-
-
-
-
-iplot=F,score=F,plpot=F,band=F
-  0  0.000000  0.000000,nnne=  0,pallst=F
-xa=   2.00000,thetad= 330.00000,epsdisp=   0.00001,epsforce=   0.00001
-relax 111
-emin_dos=  -0.50000,emax_dos=   0.50000,sig_dos=   0.01500
-nkpt=  265,nx=16,ny=16,nz=16
