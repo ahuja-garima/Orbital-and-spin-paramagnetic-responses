@@ -8,8 +8,6 @@ data3 = [0.16, 0.35, 0.57]
 x = np.arange(len(categories))
 width = 0.22
 fig, ax = plt.subplots(figsize=(7, 5))
-
-# First bar: solid color
 bars1 = ax.bar(
     x - width,
     data1,
@@ -18,7 +16,6 @@ bars1 = ax.bar(
     edgecolor='black',
     label='Total'
 )
-# Second bar: solid color + hatch pattern
 bars2 = ax.bar(
     x,
     data2,
@@ -28,7 +25,6 @@ bars2 = ax.bar(
     edgecolor='black',
     label='State-change'
 )
-# Third bar: lighter color + hatch pattern
 bars3 = ax.bar(
     x + width,
     data3,
@@ -38,7 +34,6 @@ bars3 = ax.bar(
     edgecolor='black',
     label='Occ-change'
 )
-# Labels and formatting
 ax.set_xticks(x )
 ax.tick_params(axis='y', labelsize=24)
 #ax.set_yticks(y,fontsize=5)
