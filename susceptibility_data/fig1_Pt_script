@@ -1,0 +1,59 @@
+import numpy as np
+import matplotlib.pyplot as plt
+plt.rcParams['font.family'] = 'Arial'
+categories = ['$LL$', '$SO$', '$SS$',]
+data1 = [0.76, 0.40, 0.70] 
+data2 = [0.60, 0.05, 0.13] 
+data3 = [0.16, 0.35, 0.57] 
+x = np.arange(len(categories))
+width = 0.22
+fig, ax = plt.subplots(figsize=(7, 5))
+
+# First bar: solid color
+bars1 = ax.bar(
+    x - width,
+    data1,
+    width,
+    color='darkblue',
+    edgecolor='black',
+    label='Total'
+)
+# Second bar: solid color + hatch pattern
+bars2 = ax.bar(
+    x,
+    data2,
+    width,
+    color='lightblue',
+    hatch='///',
+    edgecolor='black',
+    label='State-change'
+)
+# Third bar: lighter color + hatch pattern
+bars3 = ax.bar(
+    x + width,
+    data3,
+    width,
+    color='royalblue',
+    hatch='\\',
+    edgecolor='black',
+    label='Occ-change'
+)
+# Labels and formatting
+ax.set_xticks(x )
+ax.tick_params(axis='y', labelsize=24)
+#ax.set_yticks(y,fontsize=5)
+ax.set_xticklabels(categories, fontsize=24)
+ax.set_ylabel(r'$\chi_{\alpha\alpha}  (\times 10^{-4})$', fontsize=28)
+ax.set_ylim(0.0,0.9)
+ax.tick_params(axis='y', which='major', length=10, width=2, labelsize=24)
+plt.text(0.06, 0.9, 'Pt', transform=plt.gca().transAxes,
+          fontsize=30, color='darkblue', fontweight='normal')
+ax.legend(
+    prop={'size': 18},
+    loc='upper center',
+    bbox_to_anchor=(0.5, 1.0),
+    ncol=1
+)
+plt.tight_layout()
+plt.savefig('bars_Pt.png', dpi=500, bbox_inches='tight')
+plt.show()
