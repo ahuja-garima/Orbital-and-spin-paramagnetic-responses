@@ -1,0 +1,54 @@
+import numpy as np
+import matplotlib.pyplot as plt
+categories = ['$LL$', '$SO$', '$SS$',]
+data1 = [2.52, -0.05, 0.88]   
+data2 = [2.51, -0.05, 0.0017] 
+data3 = [0.006, 0.0001, 0.88] 
+
+x = np.arange(len(categories))
+width = 0.22
+
+fig, ax = plt.subplots(figsize=(7, 5))
+bars1 = ax.bar(
+    x - width,
+    data1,
+    width,
+    color='crimson',
+    edgecolor='black',
+    label='Total'
+)
+bars2 = ax.bar(
+    x,
+    data2,
+    width,
+    color='pink',
+    hatch='///',
+    edgecolor='black',
+    label='State-change'
+)
+bars3 = ax.bar(
+    x + width,
+    data3,
+    width,
+    color='blueviolet',
+    hatch='\\',
+    edgecolor='black',
+    label='Occ-change'
+)
+ax.set_xticks(x)
+ax.tick_params(axis='y', labelsize=24)
+ax.set_xticklabels(categories, fontsize=24)
+ax.set_ylabel(r'$\chi_{\alpha\alpha}  (\times 10^{-4})$', fontsize=28)
+ax.tick_params(axis='y', which='major', length=11, width=2, labelsize=24)
+ax.set_ylim(-0.15,3.1)
+plt.text(0.06, 0.9, 'V', transform=plt.gca().transAxes,
+          fontsize=30, color='red', fontweight='normal')
+ax.legend(
+    prop={'size': 20},
+    loc='upper center',
+    bbox_to_anchor=(0.5, 1.0),
+    ncol=1
+)
+plt.tight_layout()
+plt.savefig('bars_V.png', dpi=500, bbox_inches='tight')
+plt.show()
