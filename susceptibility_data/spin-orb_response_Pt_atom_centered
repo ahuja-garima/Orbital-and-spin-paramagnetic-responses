@@ -1,4 +1,4 @@
-Fermi Energy  spin-orb total  spin-orb state    spin-orb occ
+Fermi Energy  spin-orb total  spin-orb state    spin-orb occ    #The Fermi energy is shifted and the data are interpolated while preserving the underlying spectral character and all relevant information. Data can be read at true Fermi energy (0 eV).
 ---------------------------------------------------------------
     -7.97275898     -0.00107575     -0.00000090     -0.00107485
     -7.93267882     -0.00128283     -0.00000050     -0.00128233
