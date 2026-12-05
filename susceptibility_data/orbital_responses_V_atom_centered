@@ -1,4 +1,4 @@
-    Fermi Energy    orb         #The Fermi energy is shifted and the data are interpolated while preserving the underlying spectral character and all relevant information. Data can be read at true Fermi energy (0 eV).
+    Fermi Energy    orb         #The Fermi energy is shifted and the data are interpolated while preserving the underlying features and all relevant information. Data can be read at true Fermi energy (0 eV).
     -7.99680263     -0.00000001
     -7.95672247     -0.00000001
     -7.91664231     -0.00000001
