@@ -1,4 +1,4 @@
-  Fermi Energy       orb_total       orb_state         orb_occ
+  Fermi Energy       orb_total       orb_state         orb_occ   #The Fermi energy is shifted and the data are interpolated while preserving the underlying spectral character and all relevant information. Data can be read at true Fermi energy (0 eV).
 ---------------------------------------------------------------
     -7.99680263      0.00000000      0.00000000     -0.00000000
     -7.95672247      0.00000000      0.00000000     -0.00000000
