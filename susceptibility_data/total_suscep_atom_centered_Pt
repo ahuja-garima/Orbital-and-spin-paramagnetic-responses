@@ -1,4 +1,4 @@
-   Fermi Energy      susceptibility
+   Fermi Energy      susceptibility  The Fermi energy is shifted, and the data are interpolated while preserving the characteristic features and all relevant information. True Fermi energy (0 eV).
     -7.97275898      0.06630184
     -7.93267882      0.06843725
     -7.89259866      0.07119101
