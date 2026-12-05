@@ -1,4 +1,4 @@
- Fermi Energy  spin-orb_total  spin-orb_state    spin-orb_occ   #The Fermi energy is shifted and the data are interpolated while preserving the underlying spectral character and all relevant information. Data can be read at true Fermi energy (0 eV).
+ Fermi Energy  spin-orb_total  spin-orb_state    spin-orb_occ   #The Fermi energy is shifted and the data are interpolated while preserving the underlying features and all relevant information. Data can be read at true Fermi energy (0 eV).
 ---------------------------------------------------------------
     -7.97275898     -0.00752511     -0.00001846     -0.00750665
     -7.93267882     -0.00795273     -0.00001947     -0.00793326
