@@ -1,4 +1,4 @@
-   Fermi Energy      spin total      spin state        spin occ
+   Fermi Energy      spin total      spin state        spin occ   The Fermi energy is shifted, and the data are interpolated while preserving the characteristic features and all relevant information. True Fermi energy (0 eV).
 ---------------------------------------------------------------
     -7.97275898      0.06576904      0.00002474      0.06574429
     -7.93267882      0.06796812      0.00002638      0.06794174
