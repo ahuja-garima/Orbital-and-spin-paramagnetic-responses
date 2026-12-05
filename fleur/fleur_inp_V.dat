@@ -36,3 +36,4 @@ xa=   2.00000,thetad= 330.00000,epsdisp=   0.00001,epsforce=   0.00001
 relax 111
 emin_dos=  -0.50000,emax_dos=   0.50000,sig_dos=   0.01500
 nkpt=  297,nx=31,ny=31,nz=31
+##input file for DFT calculations -- V, relevant parameters can be changed for steps involved in calculations.
