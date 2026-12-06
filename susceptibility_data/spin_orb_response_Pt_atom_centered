@@ -1,4 +1,4 @@
-     Fermi energy    spin-orb         #
+     Fermi energy    spin-orb         #The Fermi energy is shifted and the data are interpolated while preserving the features and all relevant information. Data can be plotted and read at true Fermi energy (0 eV).
     -7.97275898     -0.00107575
     -7.93267882     -0.00128283
     -7.89259866     -0.00159606
